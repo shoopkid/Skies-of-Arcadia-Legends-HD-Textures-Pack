@@ -1,6 +1,6 @@
 ======================================================================
 SKIES OF ARCADIA LEGENDS - HD TEXTURE PACK (DOLPHIN MOD)
-Version: 0.3.3 (BC7 DDS Release)
+Version: 0.3.4 (BC7 DDS Patch Release)
 Curator & Maintainer: Shoopkid
 Originally by Bighead & frozenwings
 ======================================================================
@@ -15,6 +15,19 @@ Microsoft DirectX BC7 DDS format with full hardware mipmaps (-m 0). Using
 BC7 DDS bypasses CPU runtime decoding overhead and allows textures to load 
 directly into GPU VRAM using Dolphin's texture prefetching, eliminating 
 frame-time spikes and micro-stuttering during gameplay.
+
+
+CHANGELOG - VERSION 0.3.4
+-------------------------
+1. Dark Rift Maze (122a) Cloud & Environment Overhaul (Packages 01, 02a, 03b)
+   - Fixed the solid blurry wall covering the Dark Rift Maze by removing two
+     misfiled 100% solid-opaque cloud textures that had been hiding in
+     01\Party\Vyse\Costume (f217d5ebba46b719) and 02\002\002a\002ahiru
+     (b3eedbfabbe3e495), and replacing them with properly alpha-preserved 4x
+     remasters in their canonical 03\122\122a folder.
+   - Remastered and replaced 11 additional Dark Rift Maze (122a) cloud, vortex,
+     and atmosphere textures (13 replaced total in 122a) and removed
+     tex1_128x128_m_ff0b34d613819d11_14.dds.
 
 
 CHANGELOG - VERSION 0.3.3
