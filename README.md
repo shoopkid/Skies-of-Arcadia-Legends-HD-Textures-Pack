@@ -1,55 +1,58 @@
 # Skies of Arcadia Legends — HD & 4K Texture Pack (Dolphin Mod)
 
-[![Release](https://img.shields.io/badge/Release-v0.3.1-blue.svg)](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases)
+[![Release](https://img.shields.io/badge/Release-v0.3.3-blue.svg)](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/tag/v0.3.3)
 [![Platform](https://img.shields.io/badge/Platform-Dolphin%20Emulator-0078D7.svg)](https://dolphin-emu.org/)
 [![GameCube IDs](https://img.shields.io/badge/GameCube-GEAE01%20%7C%20GEAP8P%20%7C%20GEAJ8P-green.svg)](https://gametdb.com/GameCube/GEAE01)
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](LICENSE)
 
-> **Originally by Bighead & frozenwings, continued, expanded, and curated by Shoopkid.**  
-> A comprehensive, zero-stutter 4x HD & 4K texture overhaul mod for the GameCube classic *Skies of Arcadia Legends*, tailored specifically for Dolphin Emulator (1080p, 1440p, 4K UHD).
+> **Originally by Bighead & frozenwings — continued, expanded, and curated by Shoopkid.**  
+> The definitive, zero-stutter 4x HD & 4K BC7 DDS texture overhaul for the GameCube classic *Skies of Arcadia Legends*, engineered specifically for Dolphin Emulator (1080p, 1440p, 4K UHD).
 
 ---
 
-## Downloads (Version 0.3.1)
+## Downloads (Version 0.3.3 — Latest Definitive Release)
 
-All texture packages are available for download as modular `.7z` archives on the **[GitHub Releases Page](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/tag/v0.3.1)**:
+All 10 modular packages have been rebuilt for **v0.3.3** (`8.63 GB` total across `29,370` verified BC7 DDS textures) on the **[GitHub Releases Page](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/tag/v0.3.3)**:
+
+> **Upgrading from v0.3.0 / v0.3.1 / v0.3.2?** Please **delete or move your old `Load/Textures/GEA/` folder first** before extracting v0.3.3. Because v0.3.3 renames over 3,000 paletted textures and removes dead legacy duplicates and broken shadow files, a clean install prevents old files from lingering.
 
 | Package | Archive Name | Download Link | Description |
 | :--- | :--- | :--- | :--- |
-| **01. Characters & Enemies** | `01_SoAL_HD_Characters_and_Enemies_v0.3.1.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.1/01_SoAL_HD_Characters_and_Enemies_v0.3.1.7z) | Playable party members, battle costumes, weapons, Admirals, NPCs, world enemies, bounties, Gigas, and bosses (1.38 GB) |
-| **02a. Towns & Ports (Part 1)** | `02a_SoAL_HD_Towns_and_Ports_Part1_v0.3.1.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.1/02a_SoAL_HD_Towns_and_Ports_Part1_v0.3.1.7z) | Pirate Isle, Sailor's Island, Lower City Valua, Maramba City, Horteka, and Nasrad (1.29 GB) |
-| **02b. Towns & Ports (Part 2)** | `02b_SoAL_HD_Towns_and_Ports_Part2_v0.3.1.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.1/02b_SoAL_HD_Towns_and_Ports_Part2_v0.3.1.7z) | Crescent Isle HQ, Esperanza, Yafutoma, Tenkou Island, and Great Silver Shrine (1.33 GB) |
-| **03a. Dungeons & Ruins (Part 1)** | `03a_SoAL_HD_Dungeons_and_Ruins_Part1_v0.3.1.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.1/03a_SoAL_HD_Dungeons_and_Ruins_Part1_v0.3.1.7z) | Alfonso's Ship, Shrine Island, Valuan Catacombs, Upper City, Temple of Pyrynn, Moonstone Mountain, Rixis, and Daccat's Island (1.15 GB) |
-| **03b. Dungeons & Ruins (Part 2)** | `03b_SoAL_HD_Dungeons_and_Ruins_Part2_v0.3.1.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.1/03b_SoAL_HD_Dungeons_and_Ruins_Part2_v0.3.1.7z) | Grand Fortress, Mt. Kazai, The Dark Rift, Glacia, Maw of Tartas, Dangral Island, The Vortex, The Hydra, and Soltis (1.44 GB) |
-| **04. Ships & Ship Battles** | `04_SoAL_HD_Ships_and_Ship_Battles_v0.3.1.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.1/04_SoAL_HD_Ships_and_Ship_Battles_v0.3.1.7z) | Delphinus, Little Jack, Albatross, Armada vessels, gunboats, pirate ships, bridge interiors, and ship combat stages (607 MB) |
-| **05. Overworld** | `05_SoAL_HD_Overworld_v0.3.1.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.1/05_SoAL_HD_Overworld_v0.3.1.7z) | Skyboxes, cloud layers, landmasses, floating islands, discoveries, and sky rifts (143 MB) |
-| **06. Battle Arenas & Special Effects** | `06_SoAL_HD_Battle_Arenas_and_Effects_v0.3.1.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.1/06_SoAL_HD_Battle_Arenas_and_Effects_v0.3.1.7z) | Combat arenas, magic spells (all 6 Moon elements), S-Crafts, weapon trails, cannon bursts, and explosion particles (945 MB) |
-| **07. UI, Menus & Fonts** | `07_SoAL_HD_UI_Menus_and_Fonts_v0.3.1.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.1/07_SoAL_HD_UI_Menus_and_Fonts_v0.3.1.7z) | Dialogue fonts, compass, HUD command wheels, party status screens, crew cards, and shop menus (46 MB) |
-| **08. Cutscenes & Ending** | `08_SoAL_HD_Cutscenes_and_Ending_v0.3.1.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.1/08_SoAL_HD_Cutscenes_and_Ending_v0.3.1.7z) | Intro Movies A & B, story flashback artwork, mid-ocean events, endgame gauntlet, and epilogue (815 MB) |
+| **01. Characters & Enemies** | `01_SoAL_HD_Characters_and_Enemies_v0.3.3.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.3/01_SoAL_HD_Characters_and_Enemies_v0.3.3.7z) | Playable party members, battle costumes, weapons, Admirals, NPCs, world enemies, bounties, Gigas, and bosses (`1.35 GB`) |
+| **02a. Towns & Ports (Part 1)** | `02a_SoAL_HD_Towns_and_Ports_Part1_v0.3.3.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.3/02a_SoAL_HD_Towns_and_Ports_Part1_v0.3.3.7z) | Pirate Isle, Sailor's Island, Lower City Valua, Maramba City, Horteka, and Nasrad (`1.26 GB`) |
+| **02b. Towns & Ports (Part 2)** | `02b_SoAL_HD_Towns_and_Ports_Part2_v0.3.3.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.3/02b_SoAL_HD_Towns_and_Ports_Part2_v0.3.3.7z) | Crescent Isle HQ, Esperanza, Yafutoma, Tenkou Island, and Great Silver Shrine (`1.28 GB`) |
+| **03a. Dungeons & Ruins (Part 1)** | `03a_SoAL_HD_Dungeons_and_Ruins_Part1_v0.3.3.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.3/03a_SoAL_HD_Dungeons_and_Ruins_Part1_v0.3.3.7z) | Alfonso's Ship, Shrine Island, Valuan Catacombs, Upper City, Temple of Pyrynn, Moonstone Mountain, Rixis, and Daccat's Island (`1.12 GB`) |
+| **03b. Dungeons & Ruins (Part 2)** | `03b_SoAL_HD_Dungeons_and_Ruins_Part2_v0.3.3.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.3/03b_SoAL_HD_Dungeons_and_Ruins_Part2_v0.3.3.7z) | Grand Fortress, Mt. Kazai, The Dark Rift, Glacia, Maw of Tartas, Dangral Island, The Vortex, The Hydra, and Soltis (`1.34 GB`) |
+| **04. Ships & Ship Battles** | `04_SoAL_HD_Ships_and_Ship_Battles_v0.3.3.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.3/04_SoAL_HD_Ships_and_Ship_Battles_v0.3.3.7z) | Delphinus, Little Jack, Albatross, Armada vessels, gunboats, pirate ships, bridge interiors, and ship combat stages (`576 MB`) |
+| **05. Overworld** | `05_SoAL_HD_Overworld_v0.3.3.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.3/05_SoAL_HD_Overworld_v0.3.3.7z) | Skyboxes, cloud layers, landmasses, floating islands, discoveries, and sky rifts (`142 MB`) |
+| **06. Battle Arenas & Special Effects** | `06_SoAL_HD_Battle_Arenas_and_Effects_v0.3.3.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.3/06_SoAL_HD_Battle_Arenas_and_Effects_v0.3.3.7z) | Combat arenas, magic spells (all 6 Moon elements), S-Crafts, weapon trails, cannon bursts, and explosion particles (`942 MB`) |
+| **07. UI, Menus & Fonts** | `07_SoAL_HD_UI_Menus_and_Fonts_v0.3.3.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.3/07_SoAL_HD_UI_Menus_and_Fonts_v0.3.3.7z) | Dialogue fonts, compass, HUD command wheels, party status screens, crew cards, and shop menus (`46 MB`) |
+| **08. Cutscenes & Ending** | `08_SoAL_HD_Cutscenes_and_Ending_v0.3.3.7z` | [Download](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/download/v0.3.3/08_SoAL_HD_Cutscenes_and_Ending_v0.3.3.7z) | Intro Movies A & B, story flashback artwork, mid-ocean events, endgame gauntlet, and epilogue (`776 MB`) |
 
 ---
 
 ## Overview
 
-Version 0.3.1 builds upon the 100% complete disc image coverage across all **31,439 textures** with curated visual restorations, face remasters, and game-wide transparency fixes.
+All textures are provided in **Microsoft DirectX BC7 DDS** format with hardware mipmaps (`-m 0` / `-m 1`). BC7 DDS textures bypass CPU runtime decoding overhead and stream directly into GPU VRAM using Dolphin's custom texture prefetching pipeline, eliminating frame-time spikes and micro-stuttering during gameplay.
 
-All textures are provided in **Microsoft DirectX BC7 DDS** format with hardware mipmaps (`-m 0` / `-m 1`). BC7 DDS textures bypass CPU decoding overhead and stream directly into GPU VRAM using Dolphin's custom texture prefetching pipeline.
+### Why v0.3.3 Is the New Definitive Release
+* **3,053 Newly Unlocked HD Textures (Full 2-Hash Remaster):** Dolphin requires two hashes (`<tex_hash>_<tlut_hash>`) for GameCube paletted textures (`_8` CI4 / `_9` CI8). All **5,078** legacy single-hash filenames from earlier disc dumps have been audited, deduplicated, and renamed to Dolphin's exact two-hash format — unlocking **3,053** previously ignored 4x HD textures across every chapter of the game.
+* **Leaner, Cleaner Pack:** Preserved `1,549` already-fixed two-hash textures while purging thousands of dead single-hash duplicates — making `v0.3.3` smaller and faster to prefetch than `v0.3.1` despite unlocking over 3,000 more HD textures.
+* **Alpha & Shadow Safety Hardening:** Kept all **40** broken solid-black shadows removed in `v0.3.2` blocked, and quarantined **27** additional alpha-blowout / blank candidates (including a solid-white Title Splash cloud in `299a02`) so Dolphin renders clean soft shadows and effects instead of opaque squares.
+* **Battle Arena & Font Fixes:** Removed the `s041` Delphinus Dark Rift Deck sky artifact (`tex1_64x64_m_5258b0deb6cd631e_14.dds`) and fixed the `?` font glyph filename (`tex1_24x24_40710d2632c57a45_0.dds`) in both `07\Font\` and `Font DDS.zip`.
+* **Full Integrity Audit:** Verified 100% unique-stem parity (`28,964` unique textures across `29,370` `.dds` files) and valid `DDS ` headers across every file in the release.
 
-### Highlights in v0.3.1
-* **Albatross Crew & Citizen Face Remasters**: Remastered facial expressions and features for Dyne, Briggs, Timmus, Patch, Boris, Alan, Lindsi, Peter, Luke, Mabel, and Martha using Japanese Dreamcast master textures.
-* **Party Face Restorations**: Upgraded lower-resolution facial expression textures for Vyse, Aika, and Fina, restored Vyse's belt buckle geometry, and color-matched scarf highlights.
-* **Galcian Uniform & Alfonso Smile**: Stripped improper transparency causing see-through meshes on Galcian's uniform, restored clipped gold trim, and cleaned up Alfonso's smiling face texture.
-* **Combat Portraits Overhaul**: Cleaned background white-bleed noise on battle portrait badges to eliminate compression edge halos, and enforced single-level mipmaps for razor-sharp 2D battle UI.
-* **Cutscene & Environmental Restorations**: Removed halo artifacts around the Intro Movie Green Moon, repaired Ixa'taka cloud clipping, reconstructed the Valuan flagship crest and flag, repaired Albatross circular viewports, and added volumetric steam hazes in Temple of Pyrynn Area 2.
-* **Game-Wide Transparency Purge**: Cleaned low-alpha fringes and background color bleed across over 500 textures (magic spells, boss decals, foliage, lanterns, and ironwork) to eliminate square outlines and glowing borders.
+See the full **[v0.3.3 Release Notes](release_notes_v0.3.3.md)** for the complete breakdown, or browse earlier milestones ([v0.3.1](release_notes_v0.3.1.md) · [v0.3.0](release_notes_v0.3.0.md)).
 
-See the full [v0.3.1 Release Notes](release_notes_v0.3.1.md) for details.
+### Previous Milestone Highlights (Included in v0.3.3)
+* **v0.3.2:** Removed 40 solid-black shadow textures (Grand Fortress cannon room, Delphinus bridge table, Vyse costume, Glacia, and battle arenas) so soft native shadows render properly.
+* **v0.3.1:** Remastered Albatross crew & Pirate Isle citizen faces from Japanese Dreamcast masters, upgraded Vyse/Aika/Fina expressions, fixed Galcian's uniform & Alfonso's smile, cleaned 500+ low-alpha fringes, and overhauled 2D combat portraits with single-level mipmaps.
 
 ---
 
 ## Comparison Gallery
 
-Here is a side-by-side showcase comparing the original GameCube textures with the new high-definition replacements:
+Here is a side-by-side showcase comparing the original GameCube textures with the high-definition replacements:
 
 ### Vyse
 | Original GameCube | HD Texture Pack (4x BC7 DDS) |
@@ -91,12 +94,12 @@ Here is a side-by-side showcase comparing the original GameCube textures with th
 ## How to Install on Dolphin Emulator
 
 ### 1. Download & Extract
-* Download the desired `.7z` packages from the table above or the [Releases page](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases).
+* Download all 10 `.7z` packages from the table above or the [Releases page](https://github.com/shoopkid/Skies-of-Arcadia-Legends-HD-Textures-Pack/releases/tag/v0.3.3).
 * Select the downloaded `.7z` files, right-click, and choose **7-Zip → Extract Here**.
 * All archives unpack into a unified **`GEA`** directory (the GameCube title ID for *Skies of Arcadia Legends*).
 
 ### 2. Move to Dolphin's Textures Directory
-Copy or move the extracted **`GEA`** folder into Dolphin's texture load path:
+Copy or move the extracted **`GEA`** folder into Dolphin's texture load path *(if upgrading from an older version, delete or move your previous `GEA` folder first)*:
 * **Windows:** `Documents\Dolphin Emulator\Load\Textures\`
 * **macOS:** `~/Library/Application Support/Dolphin/Load/Textures/`
 * **Linux:** `~/.local/share/dolphin-emu/Load/Textures/`
@@ -104,21 +107,22 @@ Copy or move the extracted **`GEA`** folder into Dolphin's texture load path:
 The folder structure inside `Load/Textures/` will look like this:
 ```text
 Load/Textures/GEA/
-  ├── 01 - Characters & Enemies/
-  ├── 02 - Towns & Ports/
-  ├── 03 - Dungeons & Ruins/
-  ├── 04 - Ships & Ship Battles/
-  ├── 05 - Overworld/
-  ├── 06 - Battle Arenas & Effects/
-  ├── 07 - UI, Menus & Fonts/
-  └── 08 - Cutscenes & Ending/
+  ├── 01/   (Characters & Enemies)
+  ├── 02/   (Towns & Ports)
+  ├── 03/   (Dungeons & Ruins)
+  ├── 04/   (Ships & Ship Battles)
+  ├── 05/   (Overworld)
+  ├── 06/   (Battle Arenas & Effects)
+  ├── 07/   (UI, Menus & Fonts)
+  └── 08/   (Cutscenes & Ending)
 ```
+*(See `Model_Directory_Map.csv` on the Releases page for the full map of every scene/folder code.)*
 
 ### 3. Configure Dolphin Settings
 1. Open Dolphin Emulator and click **Graphics**.
 2. On the **Advanced** tab:
    * Check **Load Custom Textures**.
-   * Check **Prefetch Custom Textures** *(Preloads BC7 DDS directly into GPU VRAM on startup to eliminate runtime hitching).*
+   * Check **Prefetch Custom Textures** *(Preloads BC7 DDS directly into GPU VRAM on startup to eliminate runtime hitching — recommended for 16 GB+ RAM).*
 3. On the **Enhancements** tab:
    * Internal Resolution: **3x (1080p)**, **4x (1440p)**, or **5x (4K)**.
    * Anisotropic Filtering: **8x** or **16x**.
@@ -136,4 +140,5 @@ Load/Textures/GEA/
 * **SEGA & Overworks:** Original game development.
 * **Bighead & frozenwings:** Foundational Dolphin HD texture project (2020).
 * **Shoopkid:** Raw ISO dump extraction, 4x upscaling, curation, QA auditing, and BC7 DDS optimization.
+* **@ogdanimal:** Identifying and compiling the 5,078 GameCube paletted 2-hash Dolphin mappings, shadow testing, and UI font glyph fix.
 * **Dolphin Emulator Development Team:** Texture replacement engine and prefetch pipeline.

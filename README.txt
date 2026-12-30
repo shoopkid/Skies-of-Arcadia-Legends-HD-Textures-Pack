@@ -1,6 +1,6 @@
 ======================================================================
 SKIES OF ARCADIA LEGENDS - HD TEXTURE PACK (DOLPHIN MOD)
-Version: 0.3.0 (BC7 DDS Release)
+Version: 0.3.3 (BC7 DDS Release)
 Curator & Maintainer: Shoopkid
 Originally by Bighead & frozenwings
 ======================================================================
@@ -10,14 +10,33 @@ OVERVIEW
 This is a 4x HD texture replacement package for the GameCube release of 
 "Skies of Arcadia Legends" (Title ID: GEA), designed for Dolphin Emulator.
 
-Version 0.3.0 completes 100% coverage of all 31,010 textures extracted 
-directly from the game disc's internal archives (.mld and .mlk).
-
 All textures have been converted from the master 28.04 GB PNG library into 
 Microsoft DirectX BC7 DDS format with full hardware mipmaps (-m 0). Using 
 BC7 DDS bypasses CPU runtime decoding overhead and allows textures to load 
 directly into GPU VRAM using Dolphin's texture prefetching, eliminating 
 frame-time spikes and micro-stuttering during gameplay.
+
+
+CHANGELOG - VERSION 0.3.3
+-------------------------
+1. Full 2-Hash Paletted Texture Filename Fix (3,053 Textures Unlocked)
+   - Processed all 5,078 legacy single-hash GameCube paletted textures (_8 CI4
+     and _9 CI8) to Dolphin's required two-hash format (tex_hash + tlut_hash),
+     unlocking 3,053 previously ignored HD textures across the entire game.
+   - Preserved 1,549 already-fixed two-hash textures and removed dead legacy
+     single-hash duplicates.
+   - Kept all 40 broken solid-black shadows from v0.3.2 blocked and held back
+     27 quarantined alpha/blank candidates (13 blown-out/wiped alpha + 14 blank)
+     to prevent solid-square regressions.
+   - Special thanks to @ogdanimal for compiling the full 5,078 mapping list.
+
+2. UI & Fonts Fix (Package 07)
+   - Fixed the '?' font glyph filename (tex1_24x24_40710d2632c57a45_0(1).dds
+     -> tex1_24x24_40710d2632c57a45_0.dds) in both 07\Font and Font DDS.zip.
+
+3. Battle Arena Fix (Package 06)
+   - Removed s041 Delphinus Dark Rift Deck sky texture
+     (tex1_64x64_m_5258b0deb6cd631e_14.dds) so Dolphin renders the clean original.
 
 
 CHANGELOG - VERSION 0.3.0
